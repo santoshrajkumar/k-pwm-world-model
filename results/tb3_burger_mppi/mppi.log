@@ -1,0 +1,25 @@
+00:55:12  model /home/santosh/Research/k_pwm_shipped/trained_models/tb3_burger/tb3_burger_EM_trained.pkl, device cuda, shapes ['3-lobe', 'Five-lobe', 'Circle'], seeds [0, 1, 2, 3, 4]
+00:55:12  MPPI {"horizon": 20, "samples": 512, "sigma_v": 0.05, "sigma_w": 0.3, "alpha": 0.85, "q_p": 100.0, "q_h": 1.0, "q_du": 0.5, "lambda_a": 0.01, "lambda_unc": 0.001, "gamma": 0.98, "temperature": 0.05, "v_max": 0.22, "w_max": 2.84}, context 8, stride 5
+00:55:20  3-lobe    seed 0: position RMSE 2.75 cm (max 6.6), heading RMSE 6.7 deg, 12.2 ms/step
+00:55:26  Five-lobe seed 0: position RMSE 2.25 cm (max 5.0), heading RMSE 9.8 deg, 12.1 ms/step
+00:55:33  Circle    seed 0: position RMSE 2.59 cm (max 4.7), heading RMSE 5.4 deg, 12.4 ms/step
+00:55:39  3-lobe    seed 1: position RMSE 2.31 cm (max 5.8), heading RMSE 5.4 deg, 12.1 ms/step
+00:55:46  Five-lobe seed 1: position RMSE 2.55 cm (max 5.1), heading RMSE 9.6 deg, 12.4 ms/step
+00:55:52  Circle    seed 1: position RMSE 2.10 cm (max 4.2), heading RMSE 5.4 deg, 11.9 ms/step
+00:55:59  3-lobe    seed 2: position RMSE 2.43 cm (max 5.0), heading RMSE 5.6 deg, 12.3 ms/step
+00:56:06  Five-lobe seed 2: position RMSE 3.01 cm (max 8.8), heading RMSE 11.2 deg, 12.5 ms/step
+00:56:12  Circle    seed 2: position RMSE 2.51 cm (max 4.7), heading RMSE 5.9 deg, 12.4 ms/step
+00:56:19  3-lobe    seed 3: position RMSE 2.30 cm (max 5.7), heading RMSE 5.6 deg, 12.9 ms/step
+00:56:26  Five-lobe seed 3: position RMSE 2.63 cm (max 6.4), heading RMSE 9.5 deg, 13.0 ms/step
+00:56:33  Circle    seed 3: position RMSE 2.57 cm (max 5.7), heading RMSE 5.3 deg, 12.8 ms/step
+00:56:39  3-lobe    seed 4: position RMSE 2.30 cm (max 4.7), heading RMSE 5.3 deg, 12.5 ms/step
+00:56:46  Five-lobe seed 4: position RMSE 2.73 cm (max 5.7), heading RMSE 10.4 deg, 12.6 ms/step
+00:56:53  Circle    seed 4: position RMSE 2.53 cm (max 4.7), heading RMSE 5.4 deg, 12.6 ms/step
+00:56:53  summary over seeds (mean +- std):
+00:56:53    3-lobe    position RMSE 2.42 +- 0.17 cm, heading RMSE 5.7 +- 0.5 deg; best seed 3
+00:56:53    Five-lobe position RMSE 2.63 +- 0.25 cm, heading RMSE 10.1 +- 0.6 deg; best seed 0
+00:56:53    Circle    position RMSE 2.46 +- 0.18 cm, heading RMSE 5.5 +- 0.2 deg; best seed 1
+00:57:05  replay saved: /home/santosh/Research/k_pwm_shipped/results/tb3_burger_mppi/3-lobe_best_seed3.mp4
+00:57:17  replay saved: /home/santosh/Research/k_pwm_shipped/results/tb3_burger_mppi/five-lobe_best_seed0.mp4
+00:57:29  replay saved: /home/santosh/Research/k_pwm_shipped/results/tb3_burger_mppi/circle_best_seed1.mp4
+00:57:29  results in /home/santosh/Research/k_pwm_shipped/results/tb3_burger_mppi
